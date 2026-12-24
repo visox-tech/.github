@@ -1,6 +1,6 @@
 # Perfil público de Visox
 
-[Ver la organización](https://github.com/Visox-S-A-C) · [Visitar Visox](https://visox.tech/)
+[Ver la organización](https://github.com/visox-tech) · [Visitar Visox](https://visox.tech/)
 
 GitHub muestra [profile/README.md](profile/README.md) en la portada de la organización. Las imágenes están en [profile/assets](profile/assets). Este repositorio solo contiene material de presentación, no el código de las aplicaciones.
 
