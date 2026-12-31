@@ -1,59 +1,47 @@
 <a href="https://visox.tech/"><img width="100%" src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/visox.png" alt="Visox · Software para trabajar mejor · Ica, Perú"></a>
 
 <p align="center">
-  <a href="https://visox.tech/servicios"><strong>Servicios</strong></a> ·
   <a href="https://visox.tech/proyectos"><strong>Proyectos</strong></a> ·
+  <a href="https://visox.tech/servicios"><strong>Servicios</strong></a> ·
+  <a href="https://visox.tech/planes"><strong>Planes</strong></a> ·
   <a href="https://visox.tech/blog"><strong>Blog</strong></a> ·
   <a href="https://visox.tech/contacto"><strong>Hablemos</strong></a>
 </p>
 
 Desde **Ica, Perú**, desarrollamos software a medida y conectamos las herramientas que los equipos usan a diario. Por ejemplo, cuando se confirma un pedido, el sistema puede actualizar el inventario y avisar a despacho sin que alguien tenga que registrar la venta dos veces.
 
-## Productos que estamos construyendo
+## Productos para negocios
 
-<a href="https://obrumi.visox.tech/"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/obrumi.svg" width="196" alt="Obrumi"></a>
+| Producto | Qué hace |
+| :---: | :--- |
+| <a href="https://visox.tech/proyectos/kuyox"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/kuyox.svg" width="180" alt="Kuyox"></a> | **Gimnasios y estudios.** Socios, membresías, ingresos y cierre de caja.<br>Demo coordinada · [Conocer Kuyox](https://visox.tech/proyectos/kuyox) |
+| <a href="https://visox.tech/proyectos/yatiqo"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/yatiqo.svg" width="180" alt="Yatiqo"></a> | **Academias y colegios.** Matrículas, asistencia, pagos y simulacros corregidos desde una foto.<br>Demo gratuita · [Conocer Yatiqo](https://visox.tech/proyectos/yatiqo) |
+| <a href="https://visox.tech/proyectos/cuculi"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/cuculi.svg" width="180" alt="Cuculí"></a> | **Tiendas en línea.** Responde por WhatsApp e Instagram con tu catálogo y organiza los pedidos.<br>Solo demostraciones por ahora · [Conocer Cuculí](https://visox.tech/proyectos/cuculi) |
+| <a href="https://visox.tech/proyectos/fedaria"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/fedaria.svg" width="180" alt="Fedaria"></a> | **Libro de Reclamaciones virtual.** Recibe reclamos por QR y muestra cuánto falta para responder.<br>Acceso por invitación · [Conocer Fedaria](https://visox.tech/proyectos/fedaria) |
+| <a href="https://visox.tech/proyectos/obrumi"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/obrumi.svg" width="180" alt="Obrumi"></a> | **Construcción.** Metrados, costos unitarios, presupuestos y avance de obra en Windows.<br>Beta privada · [Conocer Obrumi](https://visox.tech/proyectos/obrumi) |
 
-**Construcción · Beta privada para Windows.** Con Obrumi puedes calcular metrados, desglosar el precio de cada partida y comparar el avance de una obra con lo programado. Los archivos de trabajo se guardan en tu equipo.
+<a href="https://visox.tech/proyectos"><img width="100%" src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/catalogo.webp" alt="Catálogo de visox.tech con las tarjetas de Kuyox, Yatiqo, Cuculí, Fedaria y Obrumi"></a>
 
-<a href="https://obrumi.visox.tech/documentacion/intercambio-y-bim/bim/"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/bim.png" width="100%" alt="Visor de Obrumi con un modelo de dos plantas y sus partidas de presupuesto"></a>
+## Para quien diseña y programa
 
-*Modelo BIM de ensayo. Selecciona un elemento para vincularlo a una partida del presupuesto.*
+| Herramienta | Qué hace |
+| :---: | :--- |
+| <a href="https://visox.tech/proyectos/pautario"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/pautario.svg" width="180" alt="Pautario"></a> | **Método de marca.** Guía a tu agente de IA del brief al manual y se detiene en cada decisión.<br>Venta por contacto · [Conocer Pautario](https://visox.tech/proyectos/pautario) |
+| <a href="https://github.com/visox-tech/repulgo"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/repulgo.svg" width="180" alt="Repulgo"></a> | **Flujo de trabajo en GitHub.** Tu agente prueba la interfaz, revisa el PR y cierra la rama.<br>Gratis, MIT · [Código](https://github.com/visox-tech/repulgo) · [Conocer Repulgo](https://visox.tech/proyectos/repulgo) |
+| <a href="https://github.com/visox-tech/orinque"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/orinque.svg" width="180" alt="Orinque"></a> | **Plugin para Orca.** Renombra, fija y ordena las sesiones de tus agentes.<br>Gratis, AGPL-3.0 · [Código](https://github.com/visox-tech/orinque) · [Conocer Orinque](https://visox.tech/proyectos/orinque) |
+| <a href="https://github.com/visox-tech/atajo"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/atajo.svg" width="180" alt="Atajo"></a> | **Lanzador para Windows.** Win + Espacio, unas letras y Enter para abrir lo que necesitas.<br>Gratis, MIT · [Código](https://github.com/visox-tech/atajo) · [Descargar](https://github.com/visox-tech/atajo/releases/latest) |
+| <a href="https://github.com/visox-tech/enchufe"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/enchufe.svg" width="180" alt="Enchufe"></a> | **Proyectos locales en Windows.** Muestra cuáles están encendidos y en qué puerto.<br>Gratis, MIT · [Código](https://github.com/visox-tech/enchufe) · [Descargar](https://github.com/visox-tech/enchufe/releases/latest) |
 
-<details>
-<summary><strong>Ver el cronograma y la curva de avance</strong></summary>
+## En camino
 
-<img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/cronograma.png" width="100%" alt="Cronograma de dos partidas en el diagrama de Gantt y curva de avance programado">
+Todavía no están disponibles.
 
-*Programación de la misma obra de ensayo. Las barras indican cuándo se ejecuta cada partida y la curva muestra el importe acumulado.*
-
-</details>
-
-[Explorar Obrumi](https://obrumi.visox.tech/) · [Consultar el manual](https://obrumi.visox.tech/documentacion/) · [Solicitar la beta](https://obrumi.visox.tech/beta/)
-
----
-
-<a href="https://visox.tech/proyectos"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/kuyox.svg" width="196" alt="Kuyox"></a>
-
-**Gimnasios y estudios · En desarrollo.** Kuyox reúne las fichas de socios, los pagos y las fechas de renovación para que el equipo de recepción pueda comprobar si una membresía sigue vigente.
-
-## Próximos productos
-
-Estos son los cinco productos que planeamos desarrollar. Aún no están disponibles para uso público.
-
-| Producto | Qué permitirá hacer |
-| :--- | :--- |
-| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/closanta.svg" width="174" alt="Closanta"> | **Closanta · gestión comercial.** Registrar oportunidades de venta y saber qué se acordó con cada cliente y cuándo volver a contactarlo. |
-| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/huarika.svg" width="174" alt="Huarika"> | **Huarika · restaurantes.** Conectar la carta digital con cocina y salón para que ambos equipos vean el estado de cada pedido. |
-| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/yatiqo.svg" width="174" alt="Yatiqo"> | **Yatiqo · academias.** Reunir matrículas, cursos y asistencia para seguir el progreso de cada estudiante. |
-| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/ranqi.svg" width="174" alt="Ranqi"> | **Ranqi · comercio electrónico.** Publicar productos y gestionar pedidos y ventas desde un mismo panel. |
-| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/yupani.svg" width="174" alt="Yupani"> | **Yupani · gestión empresarial.** Cruzar compras, ventas y existencias para decidir qué reponer en el almacén. |
-
-[Ver los proyectos de Visox →](https://visox.tech/proyectos)
+| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/ventanaverde.svg" width="180" alt="VentanaVerde"><br>Productores de la Amazonía | <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/closanta.svg" width="180" alt="Closanta"><br>Gestión comercial | <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/huarika.svg" width="180" alt="Huarika"><br>Restaurantes |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/ranqi.svg" width="180" alt="Ranqi"><br>**Comercio electrónico** | <img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/yupani.svg" width="180" alt="Yupani"><br>**Gestión empresarial** | |
 
 ## Trabajemos juntos
 
 ¿Qué tarea sigue pasando de una hoja de cálculo a otra en tu equipo? Cuéntanos cómo la resuelves hoy y qué herramientas necesitas conectar.
 
 **[contacto@visox.tech](mailto:contacto@visox.tech)** · [Conoce nuestro método](https://visox.tech/metodologia)
-
-<a href="https://visox.tech/"><img width="100%" src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/visox-tech.jpg" alt="Portada del sitio de Visox con acceso a servicios, proyectos y blog"></a>
