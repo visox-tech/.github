@@ -19,8 +19,9 @@ Desde **Ica, Perú**, desarrollamos software a medida y conectamos las herramien
 | <a href="https://visox.tech/proyectos/cuculi"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/cuculi.svg" width="180" alt="Cuculí"></a> | **Tiendas en línea.** Responde por WhatsApp e Instagram con tu catálogo y organiza los pedidos.<br>Solo demostraciones por ahora · [Conocer Cuculí](https://visox.tech/proyectos/cuculi) |
 | <a href="https://visox.tech/proyectos/fedaria"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/fedaria.svg" width="180" alt="Fedaria"></a> | **Libro de Reclamaciones virtual.** Recibe reclamos por QR y muestra cuánto falta para responder.<br>Acceso por invitación · [Conocer Fedaria](https://visox.tech/proyectos/fedaria) |
 | <a href="https://visox.tech/proyectos/obrumi"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/obrumi.svg" width="180" alt="Obrumi"></a> | **Construcción.** Metrados, costos unitarios, presupuestos y avance de obra en Windows.<br>Beta privada · [Conocer Obrumi](https://visox.tech/proyectos/obrumi) |
+| <a href="https://visox.tech/proyectos/zarpix"><img src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/logos/zarpix.svg" width="180" alt="Zarpix"></a> | **Carga por río.** Espacio en lanchas de la Amazonía y seguimiento del envío por etapas.<br>Acceso anticipado, aún sin reservas · [Conocer Zarpix](https://visox.tech/proyectos/zarpix) |
 
-<a href="https://visox.tech/proyectos"><img width="100%" src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/catalogo.webp" alt="Catálogo de visox.tech con las tarjetas de Kuyox, Yatiqo, Cuculí, Fedaria y Obrumi"></a>
+<a href="https://visox.tech/proyectos"><img width="100%" src="https://raw.githubusercontent.com/visox-tech/.github/main/profile/assets/catalogo.webp" alt="Catálogo de visox.tech con las tarjetas de Kuyox, Yatiqo, Cuculí, Fedaria, Obrumi y Zarpix"></a>
 
 ## Para quien diseña y programa
 
